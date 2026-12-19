@@ -198,7 +198,7 @@ footer{margin-top:30px;background:#2d2025;color:#f9e9ed;text-align:center;paddin
 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
-import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getAuth, GoogleAuthProvider, signInWithRedirect, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import { getFirestore, doc, getDoc, setDoc, collection, addDoc, query, where, orderBy, getDocs, serverTimestamp, runTransaction, limit } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -297,7 +297,7 @@ document.getElementById("copyBank").onclick=async()=>{try{await navigator.clipbo
 
 app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);
 async function login(){
- try{await signInWithPopup(auth,new GoogleAuthProvider())}
+ try{await signInWithRedirect(auth,new GoogleAuthProvider())}
  catch(e){alert("Đăng nhập chưa thành công: "+e.message)}
 }
 document.getElementById("loginBtn").onclick=login;
