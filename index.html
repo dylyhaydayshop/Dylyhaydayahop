@@ -7,47 +7,194 @@
 <title>DylyHayDayShop</title>
 <style>
 :root{--red:#ae1836;--pink:#fff0f3;--ink:#29242a;--muted:#776e72;--line:#efdee2;--green:#237a50}
-*{box-sizing:border-box}body{margin:0;background:#fffaf9;color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf9;color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
 header{background:linear-gradient(120deg,#86132d,#d63e5a);color:white;padding:18px max(16px,calc((100% - 1160px)/2))}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-size:25px;font-weight:900}.tag{font-size:12px;opacity:.9}
-nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}nav a{color:white;text-decoration:none;border:1px solid #ffffff55;padding:7px 12px;border-radius:22px;font-weight:650}
-.wrap{max-width:1160px;margin:auto;padding:20px 16px}.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:15px}.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 5px 20px #4c10200b}
-.heroart{background:linear-gradient(135deg,#ffe1e6,#fff4d8);display:grid;place-items:center;font-size:68px;border-radius:14px;min-height:180px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.12;margin:5px 0 10px}.muted,.sub{color:var(--muted)}.section{margin-top:27px}.section h2{margin:0 0 5px;font-size:23px}.sub{margin:0 0 14px}
-.btn{border:0;background:var(--red);color:#fff;padding:10px 14px;border-radius:10px;font-weight:750;cursor:pointer}.btn.alt{background:var(--pink);color:var(--red)}.btn.dark{background:#2b2529}.btn:disabled{opacity:.45}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.item{border:1px solid var(--line);border-radius:14px;padding:11px;background:white;display:flex;flex-direction:column;gap:7px}.pic{height:78px;border-radius:10px;background:linear-gradient(145deg,#fff1e9,#fce1e8);display:grid;place-items:center;font-size:40px}.item h3{margin:0;font-size:14px}.desc{font-size:12px;color:var(--muted)}.price{font-weight:850;color:var(--red);margin-top:auto}.item button{width:100%;padding:8px}
-.toolbar{display:flex;gap:8px;margin:12px 0}.toolbar input{flex:1;min-width:100px}.field input,.field textarea,.toolbar input{width:100%;padding:10px;border:1px solid #e7dadd;border-radius:9px;font:inherit}.field{display:flex;flex-direction:column;gap:5px;margin:9px 0}.field label{font-size:13px;font-weight:700}
-.service{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.service article{border:1px solid var(--line);border-radius:13px;padding:14px;background:white}.service h3{margin:0 0 5px;font-size:15px}.service p{margin:4px 0;color:var(--muted)}.money{color:var(--red);font-weight:850}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.note{background:#fff7df;border:1px solid #f2df9b;padding:13px;border-radius:12px;margin-top:12px}
-.cartline{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}.qty{display:flex;gap:6px;align-items:center}.qty button{border:0;background:var(--pink);border-radius:6px;padding:2px 8px}.total{font-size:19px;font-weight:900;color:var(--red);padding:12px 0}
-.cardbalance{background:linear-gradient(120deg,#8f1731,#d83c58);color:white;border-radius:14px;padding:16px}.cardbalance strong{font-size:28px;display:block}.pill{display:inline-block;background:#fce8ec;color:#a31b36;border-radius:20px;padding:3px 9px;font-size:12px;font-weight:750}
-.bank{background:#f3f7ff;border:1px solid #dce7fb;padding:14px;border-radius:12px}.hidden{display:none!important}.adminrow{padding:12px 0;border-bottom:1px solid var(--line)}.status{padding:6px;border:1px solid var(--line);border-radius:7px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:25px;font-weight:900}
+.tag{font-size:12px;opacity:.9}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
+nav a{color:white;text-decoration:none;border:1px solid #ffffff55;padding:7px 12px;border-radius:22px;font-weight:650}
+.wrap{max-width:1160px;margin:auto;padding:20px 16px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:15px}
+.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 5px 20px #4c10200b}
+.heroart{background:linear-gradient(135deg,#ffe1e6,#fff4d8);display:grid;place-items:center;font-size:68px;border-radius:14px;min-height:180px}
+.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.12;margin:5px 0 10px}
+.muted,.sub{color:var(--muted)}
+.section{margin-top:27px}
+.section h2{margin:0 0 5px;font-size:23px}
+.sub{margin:0 0 14px}
+.btn{border:0;background:var(--red);color:#fff;padding:10px 14px;border-radius:10px;font-weight:750;cursor:pointer}
+.btn.alt{background:var(--pink);color:var(--red)}
+.btn.dark{background:#2b2529}
+.btn:disabled{opacity:.45}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.item{border:1px solid var(--line);border-radius:14px;padding:11px;background:white;display:flex;flex-direction:column;gap:7px}
+.pic{height:78px;border-radius:10px;background:linear-gradient(145deg,#fff1e9,#fce1e8);display:grid;place-items:center;font-size:40px}
+.item h3{margin:0;font-size:14px}
+.desc{font-size:12px;color:var(--muted)}
+.price{font-weight:850;color:var(--red);margin-top:auto}
+.item button{width:100%;padding:8px}
+.toolbar{display:flex;gap:8px;margin:12px 0}
+.toolbar input{flex:1;min-width:100px}
+.field input,.field textarea,.toolbar input{width:100%;padding:10px;border:1px solid #e7dadd;border-radius:9px;font:inherit}
+.field{display:flex;flex-direction:column;gap:5px;margin:9px 0}
+.field label{font-size:13px;font-weight:700}
+.service{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.service article{border:1px solid var(--line);border-radius:13px;padding:14px;background:white}
+.service h3{margin:0 0 5px;font-size:15px}
+.service p{margin:4px 0;color:var(--muted)}
+.money{color:var(--red);font-weight:850}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.note{background:#fff7df;border:1px solid #f2df9b;padding:13px;border-radius:12px;margin-top:12px}
+.cartline{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;gap:6px;align-items:center}
+.qty button{border:0;background:var(--pink);border-radius:6px;padding:2px 8px}
+.total{font-size:19px;font-weight:900;color:var(--red);padding:12px 0}
+.cardbalance{background:linear-gradient(120deg,#8f1731,#d83c58);color:white;border-radius:14px;padding:16px}
+.cardbalance strong{font-size:28px;display:block}
+.pill{display:inline-block;background:#fce8ec;color:#a31b36;border-radius:20px;padding:3px 9px;font-size:12px;font-weight:750}
+.bank{background:#f3f7ff;border:1px solid #dce7fb;padding:14px;border-radius:12px}
+.hidden{display:none!important}
+.adminrow{padding:12px 0;border-bottom:1px solid var(--line)}
+.status{padding:6px;border:1px solid var(--line);border-radius:7px}
 .qrimg{display:block;width:100%;max-width:280px;margin:12px auto;border:1px solid var(--line);border-radius:12px}
 footer{margin-top:30px;background:#2d2025;color:#f9e9ed;text-align:center;padding:22px}
-@media(max-width:780px){.grid{grid-template-columns:repeat(3,1fr)}.hero,.two{grid-template-columns:1fr}}@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:8px}.item{padding:8px}.pic{height:68px}.service{grid-template-columns:1fr}.wrap{padding:14px 11px}.brand{font-size:22px}}
+@media(max-width:780px){.grid{grid-template-columns:repeat(3,1fr)}.hero,.two{grid-template-columns:1fr}}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:8px}.item{padding:8px}.pic{height:68px}.service{grid-template-columns:1fr}.wrap{padding:14px 11px}.brand{font-size:22px}}
 </style>
 </head>
 <body>
-<header><div class="top"><div><div class="brand">ð¾ DylyHayDayShop</div><div class="tag">Shop váº­t pháº©m & dá»ch vá»¥ há» trá»£ Hay Day</div></div><div id="authHeader"><button class="btn" id="loginBtn">ÄÄng nháº­p Google</button></div></div>
-<nav><a href="#nguyen-lieu">NguyÃªn liá»u</a><a href="#nong-trai">Dá»n dáº¹p & nÃ¢ng cáº¥p</a><a href="#dich-vu">Dá»ch vá»¥ chÄm farm</a><a href="#dat-hang">Giá» hÃ ng & Äáº·t ÄÆ¡n</a><a href="#tai-khoan">VÃ­ cá»§a tÃ´i</a><a href="#lien-he">LiÃªn há»</a><a href="#admin" id="adminNav" class="hidden">Quáº£n trá»</a></nav></header>
+<header>
+<div class="top">
+<div>
+<div class="brand">🌾 DylyHayDayShop</div>
+<div class="tag">Shop vật phẩm & dịch vụ hỗ trợ Hay Day</div>
+</div>
+<div id="authHeader"><button class="btn" id="loginBtn">Đăng nhập Google</button></div>
+</div>
+<nav>
+<a href="#nguyen-lieu">Nguyên liệu</a>
+<a href="#nong-trai">Dọn dẹp & nâng cấp</a>
+<a href="#dich-vu">Dịch vụ chăm farm</a>
+<a href="#dat-hang">Giỏ hàng & đặt đơn</a>
+<a href="#tai-khoan">Ví của tôi</a>
+<a href="#lien-he">Liên hệ</a>
+<a href="#admin" id="adminNav" class="hidden">Quản trị</a>
+</nav>
+</header>
 <main class="wrap">
-<section class="hero"><div class="panel"><span class="pill">DylyHayDayShop</span><h1>Gom váº­t pháº©m, chÄm farm<br>nháº¹ nhÃ ng hÆ¡n má»i ngÃ y!</h1><p class="muted">ÄÄng nháº­p Gmail Äá» quáº£n lÃ½ ÄÆ¡n hÃ ng vÃ  theo dÃµi sá» dÆ° vÃ­ cá»§a báº¡n.</p><a class="btn" href="#nguyen-lieu">KhÃ¡m phÃ¡ menu</a></div><div class="heroart">ðð»ðð¯</div></section>
-<section class="section" id="nguyen-lieu"><h2>ð´ NguyÃªn liá»u</h2><p class="sub">GiÃ¡ theo gÃ³i 100 cÃ¡i. 1 cÃ nh = 1.000Ä. CÃ³ thá» mix nguyÃªn liá»u.</p><div class="toolbar"><input id="search" placeholder="TÃ¬m nguyÃªn liá»u..."></div><div class="grid" id="products"></div></section>
-<section class="section" id="nong-trai"><h2>ð§¹ Dá»n dáº¹p & nÃ¢ng cáº¥p nÃ´ng tráº¡i</h2><div class="service" id="farmServices"></div></section>
-<section class="section" id="dich-vu"><h2>ð Dá»ch vá»¥ chÄm acc cho ngÆ°á»i báº­n rá»n</h2><div class="service" id="careServices"></div><div class="note"><b>LÆ°u Ã½ chÄm sá»± kiá»n:</b> Äá» cÃ¡c mÃ¡y trá»ng vÃ  trá»ng Äá»§ loáº¡i cÃ¢y Än quáº£; cÃ³ kim cÆ°Æ¡ng cÃ ng nhiá»u cÃ ng tá»t. KhÃ¡ch vui lÃ²ng nháº¯n shop trÆ°á»c khi giao tÃ i khoáº£n.</div></section>
-<section class="section two" id="dat-hang"><div class="panel"><h2>ð Giá» hÃ ng</h2><div id="cart"><p class="muted">ChÆ°a cÃ³ sáº£n pháº©m trong giá».</p></div><div class="total" id="cartTotal">Tá»ng: 0Ä</div><button class="btn alt" id="clearCart">XÃ³a giá» hÃ ng</button></div>
-<div class="panel"><h2>ð Äáº·t ÄÆ¡n</h2><p class="sub">ÄÆ¡n hÃ ng sáº½ gáº¯n vá»i tÃ i khoáº£n Google Äang ÄÄng nháº­p.</p><form id="orderForm"><div class="field"><label>TÃªn game / tÃªn ngÆ°á»i nháº­n *</label><input id="customer" required></div><div class="field"><label>Sá» Zalo *</label><input id="phone" required></div><div class="field"><label>ID farm / ghi chÃº</label><textarea id="details" rows="3"></textarea></div><button class="btn" type="submit">Gá»­i yÃªu cáº§u Äáº·t ÄÆ¡n</button></form><p class="desc">ÄÆ¡n hÃ ng ÄÆ°á»£c táº¡o á» tráº¡ng thÃ¡i chá» xÃ¡c nháº­n.</p></div></section>
+<section class="hero">
+<div class="panel">
+<span class="pill">DylyHayDayShop</span>
+<h1>Gom vật phẩm, chăm farm<br>nhẹ nhàng hơn mỗi ngày!</h1>
+<p class="muted">Đăng nhập Gmail để quản lý đơn hàng và theo dõi số dư ví của bạn.</p>
+<a class="btn" href="#nguyen-lieu">Khám phá menu</a>
+</div>
+<div class="heroart">🐔🌻🚜🍯</div>
+</section>
+<section class="section" id="nguyen-lieu">
+<h2>🔴 Nguyên liệu</h2>
+<p class="sub">Giá theo gói 100 cái. 1 cành = 1.000đ. Có thể mix nguyên liệu.</p>
+<div class="toolbar"><input id="search" placeholder="Tìm nguyên liệu..."></div>
+<div class="grid" id="products"></div>
+</section>
+<section class="section" id="nong-trai">
+<h2>🧹 Dọn dẹp & nâng cấp nông trại</h2>
+<div class="service" id="farmServices"></div>
+</section>
+<section class="section" id="dich-vu">
+<h2>🌟 Dịch vụ chăm acc cho người bận rộn</h2>
+<div class="service" id="careServices"></div>
+<div class="note"><b>Lưu ý chăm sự kiện:</b> Để các máy trống và trồng đủ loại cây ăn quả; có kim cương càng nhiều càng tốt. Khách vui lòng nhắn shop trước khi giao tài khoản.</div>
+</section>
+<section class="section two" id="dat-hang">
+<div class="panel">
+<h2>🛒 Giỏ hàng</h2>
+<div id="cart"><p class="muted">Chưa có sản phẩm trong giỏ.</p></div>
+<div class="total" id="cartTotal">Tổng: 0đ</div>
+<button class="btn alt" id="clearCart">Xóa giỏ hàng</button>
+</div>
+<div class="panel">
+<h2>📝 Đặt đơn</h2>
+<p class="sub">Đơn hàng sẽ gắn với tài khoản Google đang đăng nhập.</p>
+<form id="orderForm">
+<div class="field"><label>Tên game / tên người nhận *</label><input id="customer" required></div>
+<div class="field"><label>Số Zalo *</label><input id="phone" required></div>
+<div class="field"><label>ID farm / ghi chú</label><textarea id="details" rows="3"></textarea></div>
+<button class="btn" type="submit">Gửi yêu cầu đặt đơn</button>
+</form>
+<p class="desc">Đơn hàng được tạo ở trạng thái chờ xác nhận.</p>
+</div>
+</section>
 
-<section class="section" id="tai-khoan"><h2>ð¤ TÃ i khoáº£n & vÃ­ cá»§a tÃ´i</h2><div class="panel" id="accountPanel"><p class="muted">ÄÄng nháº­p Google Äá» xem vÃ­ vÃ  lá»ch sá»­ giao dá»ch.</p><button class="btn" id="loginBtn2">ÄÄng nháº­p Google</button></div></section>
-<section class="section panel hidden" id="depositPanel"><h2>ð³ Náº¡p tiá»n vÃ o vÃ­</h2><p class="sub">Chuyá»n khoáº£n MSB, tá»i thiá»u 10.000Ä.</p>
-<form id="depositForm"><div class="field"><label>Sá» tiá»n muá»n náº¡p (VNÄ)</label><input id="depositAmount" type="number" min="10000" step="1000" required></div><button class="btn" type="submit">Táº¡o mÃ£ QR chuyá»n khoáº£n</button></form>
-<div id="depositQR" class="hidden"><h3>QuÃ©t QR Äá» chuyá»n khoáº£n MSB</h3><img id="qrImage" class="qrimg" alt="MÃ£ QR chuyá»n khoáº£n MSB"><div id="depositInfo" class="bank"></div><p class="desc">Chuyá»n ÄÃºng sá» tiá»n vÃ  ná»i dung. VÃ­ chá» ÄÆ°á»£c cá»ng sau khi shop kiá»m tra tiá»n thá»±c nháº­n.</p></div><div id="myDeposits"></div></section>
+<section class="section" id="tai-khoan">
+<h2>👤 Tài khoản & ví của tôi</h2>
+<div class="panel" id="accountPanel">
+<p class="muted">Đăng nhập Google để xem ví và lịch sử giao dịch.</p>
+<button class="btn" id="loginBtn2">Đăng nhập Google</button>
+</div>
+</section>
 
-<section class="section" id="lien-he"><h2>âï¸ LiÃªn há» & thanh toÃ¡n</h2><div class="two"><div class="panel"><b>Facebook:</b> <a href="https://www.facebook.com/share/1AQL6cyAVZ/?mibextid=wwXIfr" target="_blank" rel="noopener">DylyHayDayShop</a><p><b>Zalo:</b> <a href="https://zalo.me/84393933887" target="_blank" rel="noopener">0393 933 887</a></p></div><div class="bank"><b>MSB Bank (NgÃ¢n hÃ ng HÃ ng Háº£i)</b><p>STK: <b>0393933887</b></p><p>Chá»§ TK: <b>HUá»²NH THá» BÃCH DUYÃN</b></p><button class="btn alt" id="copyBank">Sao chÃ©p STK</button></div></div></section>
+<section class="section panel hidden" id="depositPanel">
+<h2>💳 Nạp tiền vào ví</h2>
+<p class="sub">Chuyển khoản MSB, tối thiểu 10.000đ.</p>
+<form id="depositForm">
+<div class="field">
+<label>Số tiền muốn nạp (VNĐ)</label>
+<input id="depositAmount" type="number" min="10000" step="1000" required>
+</div>
+<button class="btn" type="submit">Tạo mã QR chuyển khoản</button>
+</form>
+<div id="depositQR" class="hidden">
+<h3>Quét QR để chuyển khoản MSB</h3>
+<img id="qrImage" class="qrimg" alt="Mã QR chuyển khoản MSB">
+<div id="depositInfo" class="bank"></div>
+<p class="desc">Chuyển đúng số tiền và nội dung. Ví chỉ được cộng sau khi shop kiểm tra tiền thực nhận.</p>
+</div>
+<div id="myDeposits"></div>
+</section>
 
-<section class="section panel hidden" id="admin"><h2>ð Quáº£n trá» viÃªn â vÃ­ & ÄÆ¡n hÃ ng</h2><p class="sub">Chá» tÃ i khoáº£n admin ÄÆ°á»£c cáº¥u hÃ¬nh trong Firestore Rules má»i cÃ³ quyá»n quáº£n trá».</p>
-<h3>ð³ YÃªu cáº§u náº¡p tiá»n chá» xÃ¡c nháº­n</h3><div id="adminDeposits">Äang táº£i...</div>
-<div class="two"><div><h3>Äiá»u chá»nh sá» dÆ° thá»§ cÃ´ng</h3><div class="field"><label>Gmail khÃ¡ch hÃ ng</label><input id="walletEmail" type="email" placeholder="khach@gmail.com"></div><div class="field"><label>Sá» tiá»n (VNÄ)</label><input id="walletAmount" type="number" min="1" step="1000"></div><div class="field"><label>Ghi chÃº</label><input id="walletNote" placeholder="Náº¡p tiá»n / hoÃ n tiá»n / Äiá»u chá»nh"></div><button class="btn" id="creditBtn">ï¼ Cá»ng tiá»n</button> <button class="btn dark" id="debitBtn">ï¼ Trá»« tiá»n</button><p id="walletResult" class="desc"></p></div><div><h3>ÄÆ¡n hÃ ng má»i nháº¥t</h3><div id="adminOrders">Äang táº£i...</div></div></div></section>
-</main><footer>ð¾ DylyHayDayShop Â· Cáº£m Æ¡n báº¡n ÄÃ£ á»§ng há» shop!</footer>
+<section class="section" id="lien-he">
+<h2>☎️ Liên hệ & thanh toán</h2>
+<div class="two">
+<div class="panel">
+<b>Facebook:</b>
+<a href="https://www.facebook.com/share/1AQL6cyAVZ/?mibextid=wwXIfr" target="_blank" rel="noopener">DylyHayDayShop</a>
+<p><b>Zalo:</b> <a href="https://zalo.me/84393933887" target="_blank" rel="noopener">0393 933 887</a></p>
+</div>
+<div class="bank">
+<b>MSB Bank (Ngân hàng Hàng Hải)</b>
+<p>STK: <b>0393933887</b></p>
+<p>Chủ TK: <b>HUỲNH THỊ BÍCH DUYÊN</b></p>
+<button class="btn alt" id="copyBank">Sao chép STK</button>
+</div>
+</div>
+</section>
+
+<section class="section panel hidden" id="admin">
+<h2>🔐 Quản trị viên – ví & đơn hàng</h2>
+<p class="sub">Chỉ tài khoản admin được cấu hình trong Firestore Rules mới có quyền quản trị.</p>
+<h3>💳 Yêu cầu nạp tiền chờ xác nhận</h3>
+<div id="adminDeposits">Đang tải...</div>
+<div class="two">
+<div>
+<h3>Điều chỉnh số dư thủ công</h3>
+<div class="field"><label>Gmail khách hàng</label><input id="walletEmail" type="email" placeholder="khach@gmail.com"></div>
+<div class="field"><label>Số tiền (VNĐ)</label><input id="walletAmount" type="number" min="1" step="1000"></div>
+<div class="field"><label>Ghi chú</label><input id="walletNote" placeholder="Nạp tiền / hoàn tiền / điều chỉnh"></div>
+<button class="btn" id="creditBtn">＋ Cộng tiền</button>
+<button class="btn dark" id="debitBtn">－ Trừ tiền</button>
+<p id="walletResult" class="desc"></p>
+</div>
+<div>
+<h3>Đơn hàng mới nhất</h3>
+<div id="adminOrders">Đang tải...</div>
+</div>
+</div>
+</section>
+</main>
+<footer>🌾 DylyHayDayShop · Cảm ơn bạn đã ủng hộ shop!</footer>
 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -63,37 +210,80 @@ const firebaseConfig = {
   appId: "1:836283648249:web:5f3afa136e3d370fbffa28",
   measurementId: "G-5ZRSW0WEEC"
 };
+
 const ADMIN_EMAIL = "Bichduyenhuynhthi@gmail.com";
 const MIN_DEPOSIT = 10000;
-const BANK_INFO = {bank:"MSB", account:"0393933887", accountName:"HUYNH THI BICH DUYEN"};
+const BANK_INFO = {
+  bank: "MSB",
+  account: "0393933887",
+  accountName: "HUYNH THI BICH DUYEN"
+};
 
-let app, auth, db, currentUser=null, isAdmin=false, cart={};
-const VND=n=>new Intl.NumberFormat("vi-VN").format(n||0)+"Ä";
-const products=[
-["PhÃ´ mai Äá»",4,"ð§"],["BÆ¡",3,"ð§"],["ChÃ©n kem",2,"ð¨"],["PhÃ´ mai dÃª",5,"ð§"],["Mayonaise",4,"ð¥«"],["Dáº§u Ã´ liu",2,"ð«"],["NÆ°á»c tÆ°Æ¡ng",4,"ð¶"],["Sá»£i bÃ´ng",3,"ð§¶"],["BÃ¡nh ngÃ´",3,"ð½"],["ÄÆ°á»ng tráº¯ng",2,"ð"],["ÄÆ°á»ng nÃ¢u",2,"ð¤"],["Siro",3,"ð¯"],["Trá»©ng gÃ ",2,"ð¥"],["BÃ¡nh má»³",2,"ð"],["CÃ¡",2,"ð"],["TÃ´m",4,"ð¦"],["LÃ´ng vá»t",4,"ðª¶"],["SÃ¡p ong",4,"ð"],["Máº­t ong",2,"ð¯"]
-].map((x,i)=>({id:"p"+i,name:x[0],price:x[1]*1000,unit:"100 cÃ¡i",emoji:x[2]}));
-const services=[
-["Xáº»ng","100 cÃ¡i",2000,"ðª"],["Xáº»ng","1000 cÃ¡i",12000,"ðª"],["RÃ¬u","100 cÃ¡i",1000,"ðª"],["CÆ°a","100 cÃ¡i",1000,"ðª"],["Thuá»c ná» / TNT","100 cÃ¡i",2000,"ð£"],
-["NÃ¢ng cáº¥p kho Food (Barn) & Silo","1 ngÃ y",3000,"ðï¸"],["NÃ¢ng cáº¥p kho Food (Barn) & Silo","10 ngÃ y",25000,"ðï¸"],["NÃ¢ng cáº¥p kho Food (Barn) & Silo","1 thÃ¡ng",80000,"ðï¸"],
-["NÃ¢ng cáº¥p má» Äáº¥t (Land)","1 ngÃ y",5000,"ð±"],["NÃ¢ng cáº¥p má» Äáº¥t (Land)","10 ngÃ y",35000,"ð±"],["NÃ¢ng cáº¥p má» Äáº¥t (Land)","1 thÃ¡ng",90000,"ð±"],["Tháº» mÃ u (random, nháº­n acc lÃ m tá»« AâZ)","1000 tháº»",100000,"ðï¸"],
-["ChÄm sá»± kiá»n full má»c quÃ ","1 sá»± kiá»n",80000,"ð"],["ChÄm sá»± kiá»n cáº¡nh tranh Top 1","1 sá»± kiá»n",150000,"ð¥"],["ChÄm ÄÃ o háº§m tÃ­ch kim cÆ°Æ¡ng","1 thÃ¡ng",40000,"ð"],["ChÄm Äua ngá»±a","1 tuáº§n",20000,"ð"],
-["Há» trá»£ trá»ng cÃ¢y full Äáº¥t chÃ­nh (khÃ´ng bao coin)","1 farm",10000,"ð³"],["Há» trá»£ cháº·t cÃ¢y full Äáº¥t chÃ­nh (khÃ´ng bao cÆ°a/rÃ¬u)","1 farm",8000,"ðªµ"],["Test máº£nh thÃº thá» tráº¥n","1 máº£nh thÃº",5000,"ð¦"],["Test há»p trang trÃ­ 1â2 sao","1 há»p",5000,"ð"],["Test há»p trang trÃ­ 3 sao","1 há»p",10000,"ð"]
-].map((x,i)=>({id:"s"+i,name:x[0],unit:x[1],price:x[2],emoji:x[3]}));
-const all=[...products,...services], item=id=>all.find(x=>x.id===id);
+let app, auth, db, currentUser = null, isAdmin = false, cart = {};
 
-function renderProducts(){
+const VND = n => new Intl.NumberFormat("vi-VN").format(n || 0) + "đ";
+
+const products = [
+["Phô mai đỏ",4,"🧀"],["Bơ",3,"🧈"],["Chén kem",2,"🍨"],
+["Phô mai dê",5,"🧀"],["Mayonaise",4,"🥫"],["Dầu ô liu",2,"🫒"],
+["Nước tương",4,"🍶"],["Sợi bông",3,"🧶"],["Bánh ngô",3,"🌽"],
+["Đường trắng",2,"🍚"],["Đường nâu",2,"🟤"],["Siro",3,"🍯"],
+["Trứng gà",2,"🥚"],["Bánh mì",2,"🍞"],["Cá",2,"🐟"],
+["Tôm",4,"🦐"],["Lông vịt",4,"🪶"],["Sáp ong",4,"🐝"],
+["Mật ong",2,"🍯"]
+].map((x,i)=>({
+id:"p"+i,
+name:x[0],
+price:x[1]*1000,
+unit:"100 cái",
+emoji:x[2]
+}));
+
+const services = [
+["Xẻng","100 cái",2000,"🪏"],
+["Xẻng","1000 cái",12000,"🪏"],
+["Rìu","100 cái",1000,"🪓"],
+["Cưa","100 cái",1000,"🪚"],
+["Thuốc nổ / TNT","100 cái",2000,"💣"],
+["Nâng cấp kho Food (Barn) & Silo","1 ngày",3000,"🏚️"],
+["Nâng cấp kho Food (Barn) & Silo","10 ngày",25000,"🏚️"],
+["Nâng cấp kho Food (Barn) & Silo","1 tháng",80000,"🏚️"],
+["Nâng cấp mở đất (Land)","1 ngày",5000,"🌱"],
+["Nâng cấp mở đất (Land)","10 ngày",35000,"🌱"],
+["Nâng cấp mở đất (Land)","1 tháng",90000,"🌱"],
+["Thẻ màu (random, nhận acc làm từ A–Z)","1000 thẻ",100000,"🎟️"],
+["Chăm sự kiện full mốc quà","1 sự kiện",80000,"🏆"],
+["Chăm sự kiện cạnh tranh Top 1","1 sự kiện",150000,"🥇"],
+["Chăm đào hầm tích kim cương","1 tháng",40000,"💎"],
+["Chăm đua ngựa","1 tuần",20000,"🐎"],
+["Hỗ trợ trồng cây full đất chính (không bao coin)","1 farm",10000,"🌳"],
+["Hỗ trợ chặt cây full đất chính (không bao cưa/rìu)","1 farm",8000,"🪵"],
+["Test mảnh thú thị trấn","1 mảnh thú",5000,"🦊"],
+["Test hộp trang trí 1–2 sao","1 hộp",5000,"🎁"],
+["Test hộp trang trí 3 sao","1 hộp",10000,"🎁"]
+].map((x,i)=>({
+id:"s"+i,
+name:x[0],
+unit:x[1],
+price:x[2],
+emoji:x[3]
+}));
+
+const all = [...products,...services];
+const item = id => all.find(x=>x.id===id);
+  function renderProducts(){
  const q=(document.getElementById("search").value||"").toLowerCase();
- document.getElementById("products").innerHTML=products.filter(x=>x.name.toLowerCase().includes(q)).map(x=>`<article class="item"><div class="pic">${x.emoji}</div><h3>${x.name}</h3><div class="desc">${x.unit} Â· ÄÆ°á»£c mix</div><div class="price">${VND(x.price)} / gÃ³i</div><button class="btn" data-add="${x.id}">ï¼ ThÃªm</button></article>`).join("");
+ document.getElementById("products").innerHTML=products.filter(x=>x.name.toLowerCase().includes(q)).map(x=>`<article class="item"><div class="pic">${x.emoji}</div><h3>${x.name}</h3><div class="desc">${x.unit} · được mix</div><div class="price">${VND(x.price)} / gói</div><button class="btn" data-add="${x.id}">＋ Thêm</button></article>`).join("");
 }
-function serviceCard(x){return `<article><h3>${x.emoji} ${x.name}</h3><p>${x.unit}</p><p class="money">${VND(x.price)}</p><button class="btn alt" data-add="${x.id}">ï¼ ThÃªm vÃ o giá»</button></article>`}
+function serviceCard(x){return `<article><h3>${x.emoji} ${x.name}</h3><p>${x.unit}</p><p class="money">${VND(x.price)}</p><button class="btn alt" data-add="${x.id}">＋ Thêm vào giỏ</button></article>`}
 function renderServices(){
  document.getElementById("farmServices").innerHTML=services.slice(0,12).map(serviceCard).join("");
- document.getElementById("careServices").innerHTML=services.slice(12).map(serviceCard).join()+`<article><h3>ð¿ ChÄm vÆ°á»n â lÆ°u Ã½</h3><p>KhÃ¡ch giao farm trá»ng; shop chá» cáº§n trá»ng vÃ  cháº·t cÃ¢y. KhÃ´ng bao coin, cÆ°a hoáº·c rÃ¬u theo mÃ´ táº£ tá»«ng dá»ch vá»¥.</p><p>Cháº¡y thuyá»n: há» trá»£ food khi thiáº¿u food ÄÃ³ng thuyá»n. Má»i máº£nh thÃº cáº§n 1â2 kim cÆ°Æ¡ng; máº£nh thÃº ra random, khÃ´ng chá»n tá»«ng con.</p></article>`;
+ document.getElementById("careServices").innerHTML=services.slice(12).map(serviceCard).join()+`<article><h3>🌿 Chăm vườn – lưu ý</h3><p>Khách giao farm trống; shop chỉ cần trồng và chặt cây. Không bao coin, cưa hoặc rìu theo mô tả từng dịch vụ.</p><p>Chạy thuyền: hỗ trợ food khi thiếu food đóng thuyền. Mỗi mảnh thú cần 1–2 kim cương; mảnh thú ra random, không chọn từng con.</p></article>`;
 }
 function renderCart(){
  let total=0;const rows=Object.entries(cart);
- document.getElementById("cart").innerHTML=rows.length?rows.map(([id,q])=>{const x=item(id),v=x.price*q;total+=v;return `<div class="cartline"><div><b>${x.emoji} ${x.name}</b><div class="desc">${x.unit} Â· ${VND(x.price)}</div></div><div class="qty"><button data-minus="${id}">â</button>${q}<button data-plus="${id}">+</button><b>${VND(v)}</b></div></div>`}).join():'<p class="muted">ChÆ°a cÃ³ sáº£n pháº©m trong giá».</p>';
- document.getElementById("cartTotal").textContent="Tá»ng: "+VND(total);
+ document.getElementById("cart").innerHTML=rows.length?rows.map(([id,q])=>{const x=item(id),v=x.price*q;total+=v;return `<div class="cartline"><div><b>${x.emoji} ${x.name}</b><div class="desc">${x.unit} · ${VND(x.price)}</div></div><div class="qty"><button data-minus="${id}">−</button>${q}<button data-plus="${id}">+</button><b>${VND(v)}</b></div></div>`}).join():'<p class="muted">Chưa có sản phẩm trong giỏ.</p>';
+ document.getElementById("cartTotal").textContent="Tổng: "+VND(total);
 }
 document.addEventListener("click",e=>{
  const a=e.target.closest("[data-add]"),p=e.target.closest("[data-plus]"),m=e.target.closest("[data-minus]");
@@ -103,12 +293,12 @@ document.addEventListener("click",e=>{
 });
 document.getElementById("clearCart").onclick=()=>{cart={};renderCart()};
 document.getElementById("search").oninput=renderProducts;
-document.getElementById("copyBank").onclick=async()=>{try{await navigator.clipboard.writeText(BANK_INFO.account);alert("ÄÃ£ sao chÃ©p STK "+BANK_INFO.account)}catch{alert("STK MSB: "+BANK_INFO.account)}};
+document.getElementById("copyBank").onclick=async()=>{try{await navigator.clipboard.writeText(BANK_INFO.account);alert("Đã sao chép STK "+BANK_INFO.account)}catch{alert("STK MSB: "+BANK_INFO.account)}};
 
 app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);
 async function login(){
  try{await signInWithPopup(auth,new GoogleAuthProvider())}
- catch(e){alert("ÄÄng nháº­p chÆ°a thÃ nh cÃ´ng: "+e.message)}
+ catch(e){alert("Đăng nhập chưa thành công: "+e.message)}
 }
 document.getElementById("loginBtn").onclick=login;
 document.getElementById("loginBtn2").onclick=login;
@@ -116,7 +306,7 @@ document.getElementById("loginBtn2").onclick=login;
 async function renderAccount(){
  const el=document.getElementById("accountPanel");
  if(!currentUser){
-  el.innerHTML='<p class="muted">ÄÄng nháº­p Google Äá» xem vÃ­ vÃ  lá»ch sá»­ giao dá»ch.</p><button class="btn" id="loginBtn2">ÄÄng nháº­p Google</button>';
+  el.innerHTML='<p class="muted">Đăng nhập Google để xem ví và lịch sử giao dịch.</p><button class="btn" id="loginBtn2">Đăng nhập Google</button>';
   document.getElementById("loginBtn2").onclick=login;return;
  }
  const userRef=doc(db,"users",currentUser.uid);
@@ -127,7 +317,7 @@ async function renderAccount(){
  }
  const u=snap.data();
  const tx=await getDocs(query(collection(db,"transactions"),where("uid","==",currentUser.uid),orderBy("createdAt","desc"),limit(12)));
- el.innerHTML=`<div class="cardbalance"><span>${currentUser.displayName||currentUser.email}</span><strong>${VND(u.balance)}</strong><span>Sá» dÆ° vÃ­ hiá»n táº¡i</span><p>Tá»ng tiá»n ÄÃ£ náº¡p: <b>${VND(u.totalDeposited)}</b></p></div><h3>Lá»ch sá»­ giao dá»ch</h3>${tx.empty?'<p class="muted">ChÆ°a cÃ³ giao dá»ch.</p>':tx.docs.map(d=>{const t=d.data();return `<div class="cartline"><span>${t.note||t.type}</span><b>${t.amount>=0?"+":""}${VND(t.amount)}</b></div>`}).join("")}`;
+ el.innerHTML=`<div class="cardbalance"><span>${currentUser.displayName||currentUser.email}</span><strong>${VND(u.balance)}</strong><span>Số dư ví hiện tại</span><p>Tổng tiền đã nạp: <b>${VND(u.totalDeposited)}</b></p></div><h3>Lịch sử giao dịch</h3>${tx.empty?'<p class="muted">Chưa có giao dịch.</p>':tx.docs.map(d=>{const t=d.data();return `<div class="cartline"><span>${t.note||t.type}</span><b>${t.amount>=0?"+":""}${VND(t.amount)}</b></div>`}).join("")}`;
 }
 function createVietQR(amount,code){
  const url=new URL(`https://img.vietqr.io/image/${BANK_INFO.bank}-${BANK_INFO.account}-compact2.png`);
@@ -136,25 +326,25 @@ function createVietQR(amount,code){
 }
 document.getElementById("depositForm").addEventListener("submit",async e=>{
  e.preventDefault();
- if(!currentUser)return alert("Vui lÃ²ng ÄÄng nháº­p Google trÆ°á»c.");
+ if(!currentUser)return alert("Vui lòng đăng nhập Google trước.");
  const amount=Number(document.getElementById("depositAmount").value);
- if(!Number.isSafeInteger(amount)||amount<MIN_DEPOSIT)return alert("Sá» tiá»n náº¡p tá»i thiá»u lÃ  10.000Ä.");
+ if(!Number.isSafeInteger(amount)||amount<MIN_DEPOSIT)return alert("Số tiền nạp tối thiểu là 10.000đ.");
  const code="DLY"+Date.now().toString(36).toUpperCase()+Math.random().toString(36).slice(2,6).toUpperCase();
  try{
   await addDoc(collection(db,"depositRequests"),{uid:currentUser.uid,email:currentUser.email,amount,code,status:"pending",createdAt:serverTimestamp()});
   document.getElementById("qrImage").src=createVietQR(amount,code);
-  document.getElementById("depositInfo").innerHTML=`<p><b>NgÃ¢n hÃ ng:</b> MSB</p><p><b>Sá» tÃ i khoáº£n:</b> ${BANK_INFO.account}</p><p><b>Chá»§ tÃ i khoáº£n:</b> ${BANK_INFO.accountName}</p><p><b>Sá» tiá»n:</b> ${VND(amount)}</p><p><b>Ná»i dung chuyá»n khoáº£n:</b> <strong>${code}</strong></p>`;
+  document.getElementById("depositInfo").innerHTML=`<p><b>Ngân hàng:</b> MSB</p><p><b>Số tài khoản:</b> ${BANK_INFO.account}</p><p><b>Chủ tài khoản:</b> ${BANK_INFO.accountName}</p><p><b>Số tiền:</b> ${VND(amount)}</p><p><b>Nội dung chuyển khoản:</b> <strong>${code}</strong></p>`;
   document.getElementById("depositQR").classList.remove("hidden");
   await loadMyDeposits();
- }catch(err){alert("KhÃ´ng táº¡o ÄÆ°á»£c yÃªu cáº§u náº¡p tiá»n: "+err.message)}
+ }catch(err){alert("Không tạo được yêu cầu nạp tiền: "+err.message)}
 });
 async function loadMyDeposits(){
  if(!currentUser)return;
  try{
   const result=await getDocs(query(collection(db,"depositRequests"),where("uid","==",currentUser.uid),limit(30)));
   const rows=result.docs.map(d=>d.data()).sort((a,b)=>(b.createdAt?.seconds||0)-(a.createdAt?.seconds||0));
-  document.getElementById("myDeposits").innerHTML="<h3>Lá»ch sá»­ yÃªu cáº§u náº¡p tiá»n</h3>"+(rows.length?rows.map(d=>`<div class="cartline"><span>${VND(d.amount)} Â· ${d.code}</span><b>${d.status==="approved"?"ÄÃ£ xÃ¡c nháº­n":d.status==="pending"?"Äang chá»":"Tá»« chá»i"}</b></div>`).join(""):'<p class="desc">ChÆ°a cÃ³ yÃªu cáº§u náº¡p tiá»n.</p>');
- }catch(e){document.getElementById("myDeposits").textContent="KhÃ´ng táº£i ÄÆ°á»£c lá»ch sá»­ náº¡p tiá»n: "+e.message}
+  document.getElementById("myDeposits").innerHTML="<h3>Lịch sử yêu cầu nạp tiền</h3>"+(rows.length?rows.map(d=>`<div class="cartline"><span>${VND(d.amount)} · ${d.code}</span><b>${d.status==="approved"?"Đã xác nhận":d.status==="pending"?"Đang chờ":"Từ chối"}</b></div>`).join(""):'<p class="desc">Chưa có yêu cầu nạp tiền.</p>');
+ }catch(e){document.getElementById("myDeposits").textContent="Không tải được lịch sử nạp tiền: "+e.message}
 }
 async function loadAdminDeposits(){
  if(!isAdmin)return;
@@ -162,32 +352,32 @@ async function loadAdminDeposits(){
  try{
   const result=await getDocs(query(collection(db,"depositRequests"),where("status","==","pending"),limit(50)));
   const rows=result.docs.map(d=>({id:d.id,...d.data()}));
-  el.innerHTML=rows.length?rows.map(d=>`<div class="adminrow"><b>${d.email}</b><br>Sá» tiá»n: <b class="money">${VND(d.amount)}</b><br>Ná»i dung CK: <b>${d.code}</b><br><button class="btn" data-approve-deposit="${d.id}">XÃ¡c nháº­n ÄÃ£ nháº­n tiá»n</button></div>`).join(""):'<p class="muted">KhÃ´ng cÃ³ yÃªu cáº§u náº¡p tiá»n chá» xÃ¡c nháº­n.</p>';
- }catch(e){el.textContent="Lá»i táº£i yÃªu cáº§u náº¡p tiá»n: "+e.message}
+  el.innerHTML=rows.length?rows.map(d=>`<div class="adminrow"><b>${d.email}</b><br>Số tiền: <b class="money">${VND(d.amount)}</b><br>Nội dung CK: <b>${d.code}</b><br><button class="btn" data-approve-deposit="${d.id}">Xác nhận đã nhận tiền</button></div>`).join(""):'<p class="muted">Không có yêu cầu nạp tiền chờ xác nhận.</p>';
+ }catch(e){el.textContent="Lỗi tải yêu cầu nạp tiền: "+e.message}
 }
 async function approveDeposit(depositId){
- if(!isAdmin)return alert("Báº¡n khÃ´ng cÃ³ quyá»n quáº£n trá».");
- if(!confirm("Chá» xÃ¡c nháº­n náº¿u báº¡n ÄÃ£ kiá»m tra vÃ  tháº¥y tiá»n thá»±c sá»± vÃ o tÃ i khoáº£n MSB. Tiáº¿p tá»¥c?"))return;
+ if(!isAdmin)return alert("Bạn không có quyền quản trị.");
+ if(!confirm("Chỉ xác nhận nếu bạn đã kiểm tra và thấy tiền thực sự vào tài khoản MSB. Tiếp tục?"))return;
  try{
   const depositRef=doc(db,"depositRequests",depositId);
   await runTransaction(db,async tx=>{
    const ds=await tx.get(depositRef);
-   if(!ds.exists())throw new Error("KhÃ´ng tÃ¬m tháº¥y yÃªu cáº§u.");
+   if(!ds.exists())throw new Error("Không tìm thấy yêu cầu.");
    const d=ds.data();
-   if(d.status!=="pending")throw new Error("YÃªu cáº§u nÃ y ÄÃ£ ÄÆ°á»£c xá»­ lÃ½.");
-   if(!Number.isSafeInteger(d.amount)||d.amount<MIN_DEPOSIT)throw new Error("Sá» tiá»n khÃ´ng há»£p lá».");
+   if(d.status!=="pending")throw new Error("Yêu cầu này đã được xử lý.");
+   if(!Number.isSafeInteger(d.amount)||d.amount<MIN_DEPOSIT)throw new Error("Số tiền không hợp lệ.");
    const userRef=doc(db,"users",d.uid),us=await tx.get(userRef);
-   if(!us.exists())throw new Error("KhÃ´ng tÃ¬m tháº¥y vÃ­ khÃ¡ch hÃ ng.");
+   if(!us.exists())throw new Error("Không tìm thấy ví khách hàng.");
    const u=us.data(),balance=Number(u.balance||0),deposited=Number(u.totalDeposited||0);
-   if(!Number.isSafeInteger(balance)||!Number.isSafeInteger(deposited))throw new Error("Dá»¯ liá»u vÃ­ khÃ´ng há»£p lá».");
+   if(!Number.isSafeInteger(balance)||!Number.isSafeInteger(deposited))throw new Error("Dữ liệu ví không hợp lệ.");
    const transactionRef=doc(collection(db,"transactions"));
    tx.update(userRef,{balance:balance+d.amount,totalDeposited:deposited+d.amount});
-   tx.set(transactionRef,{uid:d.uid,email:d.email,amount:d.amount,note:"Náº¡p tiá»n MSB Â· "+d.code,type:"deposit",admin:currentUser.email,createdAt:serverTimestamp()});
+   tx.set(transactionRef,{uid:d.uid,email:d.email,amount:d.amount,note:"Nạp tiền MSB · "+d.code,type:"deposit",admin:currentUser.email,createdAt:serverTimestamp()});
    tx.update(depositRef,{status:"approved",approvedAt:serverTimestamp(),approvedBy:currentUser.email});
   });
-  alert("ÄÃ£ xÃ¡c nháº­n vÃ  cá»ng tiá»n vÃ o vÃ­.");
+  alert("Đã xác nhận và cộng tiền vào ví.");
   await loadAdminDeposits();await renderAccount();
- }catch(e){alert("KhÃ´ng thá» xÃ¡c nháº­n: "+e.message)}
+ }catch(e){alert("Không thể xác nhận: "+e.message)}
 }
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-approve-deposit]");
@@ -196,32 +386,32 @@ document.addEventListener("click",e=>{
 
 document.getElementById("orderForm").onsubmit=async e=>{
  e.preventDefault();
- if(!currentUser)return alert("Vui lÃ²ng ÄÄng nháº­p Google trÆ°á»c khi Äáº·t ÄÆ¡n.");
+ if(!currentUser)return alert("Vui lòng đăng nhập Google trước khi đặt đơn.");
  const rows=Object.entries(cart);
- if(!rows.length)return alert("Giá» hÃ ng Äang trá»ng.");
+ if(!rows.length)return alert("Giỏ hàng đang trống.");
  const total=rows.reduce((s,[id,q])=>s+item(id).price*q,0);
  try{
-  await addDoc(collection(db,"orders"),{uid:currentUser.uid,email:currentUser.email,customer:document.getElementById("customer").value,phone:document.getElementById("phone").value,details:document.getElementById("details").value,items:rows.map(([id,q])=>({name:item(id).name,unit:item(id).unit,quantity:q,unitPrice:item(id).price})),total,status:"Má»i",createdAt:serverTimestamp()});
-  alert("ÄÃ£ gá»­i ÄÆ¡n hÃ ng. Shop sáº½ liÃªn há» xÃ¡c nháº­n.");cart={};renderCart();e.target.reset();
- }catch(err){alert("KhÃ´ng gá»­i ÄÆ°á»£c ÄÆ¡n: "+err.message)}
+  await addDoc(collection(db,"orders"),{uid:currentUser.uid,email:currentUser.email,customer:document.getElementById("customer").value,phone:document.getElementById("phone").value,details:document.getElementById("details").value,items:rows.map(([id,q])=>({name:item(id).name,unit:item(id).unit,quantity:q,unitPrice:item(id).price})),total,status:"Mới",createdAt:serverTimestamp()});
+  alert("Đã gửi đơn hàng. Shop sẽ liên hệ xác nhận.");cart={};renderCart();e.target.reset();
+ }catch(err){alert("Không gửi được đơn: "+err.message)}
 };
 async function adjustWallet(delta){
- const email=document.getElementById("walletEmail").value.trim().toLowerCase(),amount=Number(document.getElementById("walletAmount").value),note=document.getElementById("walletNote").value.trim()||(delta>0?"Admin cá»ng tiá»n":"Admin trá»« tiá»n");
- if(!isAdmin)return alert("Báº¡n khÃ´ng cÃ³ quyá»n quáº£n trá».");
- if(!email||!Number.isSafeInteger(amount)||amount<=0)return alert("Nháº­p Gmail vÃ  sá» tiá»n nguyÃªn há»£p lá».");
+ const email=document.getElementById("walletEmail").value.trim().toLowerCase(),amount=Number(document.getElementById("walletAmount").value),note=document.getElementById("walletNote").value.trim()||(delta>0?"Admin cộng tiền":"Admin trừ tiền");
+ if(!isAdmin)return alert("Bạn không có quyền quản trị.");
+ if(!email||!Number.isSafeInteger(amount)||amount<=0)return alert("Nhập Gmail và số tiền nguyên hợp lệ.");
  try{
   const qs=await getDocs(query(collection(db,"users"),where("email","==",email),limit(1)));
-  if(qs.empty)return alert("ChÆ°a tÃ¬m tháº¥y khÃ¡ch hÃ ng. KhÃ¡ch cáº§n ÄÄng nháº­p Ã­t nháº¥t má»t láº§n.");
+  if(qs.empty)return alert("Chưa tìm thấy khách hàng. Khách cần đăng nhập ít nhất một lần.");
   const uref=qs.docs[0].ref,uid=qs.docs[0].id;
   await runTransaction(db,async tx=>{
    const s=await tx.get(uref),u=s.data(),old=Number(u.balance||0),next=old+delta*amount;
-   if(next<0)throw new Error("Sá» dÆ° khÃ´ng Äá»§ Äá» trá»«.");
+   if(next<0)throw new Error("Số dư không đủ để trừ.");
    tx.update(uref,{balance:next,totalDeposited:Number(u.totalDeposited||0)+(delta>0?amount:0)});
    tx.set(doc(collection(db,"transactions")),{uid,email,amount:delta*amount,note,type:delta>0?"admin_credit":"admin_debit",admin:currentUser.email,createdAt:serverTimestamp()});
   });
-  document.getElementById("walletResult").textContent=`ÄÃ£ cáº­p nháº­t vÃ­ ${email}: ${delta>0?"+":"-"}${VND(amount)}`;
+  document.getElementById("walletResult").textContent=`Đã cập nhật ví ${email}: ${delta>0?"+":"-"}${VND(amount)}`;
   if(currentUser.email.toLowerCase()===email)await renderAccount();
- }catch(err){document.getElementById("walletResult").textContent="Lá»i: "+err.message}
+ }catch(err){document.getElementById("walletResult").textContent="Lỗi: "+err.message}
 }
 document.getElementById("creditBtn").onclick=()=>adjustWallet(1);
 document.getElementById("debitBtn").onclick=()=>adjustWallet(-1);
@@ -229,8 +419,8 @@ document.getElementById("debitBtn").onclick=()=>adjustWallet(-1);
 async function loadAdminOrders(){
  try{
   const s=await getDocs(query(collection(db,"orders"),orderBy("createdAt","desc"),limit(30)));
-  document.getElementById("adminOrders").innerHTML=s.empty?"ChÆ°a cÃ³ ÄÆ¡n hÃ ng.":s.docs.map(d=>{const o=d.data();return `<div class="adminrow"><b>${o.customer||o.email}</b><br><small>${o.email} Â· ${VND(o.total)}</small><br>${(o.items||[]).map(i=>`${i.name} Ã ${i.quantity}`).join(", ")}<br><span class="pill">${o.status}</span></div>`}).join("");
- }catch(e){document.getElementById("adminOrders").textContent="KhÃ´ng táº£i ÄÆ°á»£c ÄÆ¡n: "+e.message}
+  document.getElementById("adminOrders").innerHTML=s.empty?"Chưa có đơn hàng.":s.docs.map(d=>{const o=d.data();return `<div class="adminrow"><b>${o.customer||o.email}</b><br><small>${o.email} · ${VND(o.total)}</small><br>${(o.items||[]).map(i=>`${i.name} × ${i.quantity}`).join(", ")}<br><span class="pill">${o.status}</span></div>`}).join("");
+ }catch(e){document.getElementById("adminOrders").textContent="Không tải được đơn: "+e.message}
 }
 
 onAuthStateChanged(auth,async user=>{
@@ -239,13 +429,13 @@ onAuthStateChanged(auth,async user=>{
  document.getElementById("depositPanel").classList.toggle("hidden",!user);
  document.getElementById("adminNav").classList.toggle("hidden",!isAdmin);
  document.getElementById("admin").classList.toggle("hidden",!isAdmin);
- document.getElementById("authHeader").innerHTML=user?`<span>${user.displayName||user.email}</span> <button class="btn alt" id="logoutBtn">ÄÄng xuáº¥t</button>`:'<button class="btn" id="loginBtn">ÄÄng nháº­p Google</button>';
+ document.getElementById("authHeader").innerHTML=user?`<span>${user.displayName||user.email}</span> <button class="btn alt" id="logoutBtn">Đăng xuất</button>`:'<button class="btn" id="loginBtn">Đăng nhập Google</button>';
  document.getElementById("logoutBtn")?.addEventListener("click",()=>signOut(auth));
  document.getElementById("loginBtn")?.addEventListener("click",login);
  try{
   await renderAccount();
   if(user){await loadMyDeposits();if(isAdmin){await loadAdminOrders();await loadAdminDeposits()}}
- }catch(e){console.error(e);document.getElementById("accountPanel").insertAdjacentHTML("beforeend",`<p class="desc">Lá»i táº£i tÃ i khoáº£n: ${e.message}</p>`)}
+ }catch(e){console.error(e);document.getElementById("accountPanel").insertAdjacentHTML("beforeend",`<p class="desc">Lỗi tải tài khoản: ${e.message}</p>`)}
 });
 
 renderProducts();renderServices();renderCart();
